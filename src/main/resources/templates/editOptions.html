@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Edit Options</title></head>
+<body>
+<h2>Edit Account</h2>
+<p>
+    <a th:href="@{'/account/edit/single?accountNo=' + ${accountNo}}">Edit a single field</a><br>
+    <a th:href="@{'/account/edit/all?accountNo=' + ${accountNo}}">Edit all details</a><br>
+</p>
+</body>
+</html>

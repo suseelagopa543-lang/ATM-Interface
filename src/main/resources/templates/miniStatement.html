@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Mini Statement</title>
+</head>
+<body>
+
+<h2>Mini Statement</h2>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Type</th>
+        <th>Amount</th>
+        <th>Time</th>
+    </tr>
+
+    <tr th:each="t : ${transactions}">
+        <td th:text="${t.id}"></td>
+        <td th:text="${t.transactionType}"></td>
+        <td th:text="${t.amount}"></td>
+        <td th:text="${t.timestamp}"></td>
+    </tr>
+</table>
+
+</body>
+</html>

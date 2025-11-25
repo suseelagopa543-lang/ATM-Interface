@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Edit Field</title>
+</head>
+<body>
+
+<h2>Edit Single Field</h2>
+
+<form action="/account/edit/single" method="post">
+    <input type="hidden" name="accountNo" th:value="${accountNo}">
+
+    <label>Select Field:</label>
+    <select name="field">
+        <option value="name">Name</option>
+        <option value="phone">Phone</option>
+        <option value="email">Email</option>
+        <option value="address">Address</option>
+    </select>
+
+    <br><br>
+    <label>New Value:</label>
+    <input type="text" name="newValue" required>
+
+    <br><br>
+    <button type="submit">Update</button>
+</form>
+
+</body>
+</html>

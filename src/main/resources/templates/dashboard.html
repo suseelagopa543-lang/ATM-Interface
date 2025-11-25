@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Dashboard</title></head>
+<body>
+
+<h2>Welcome, <span th:text="${user.name}">User</span></h2>
+
+<a th:href="@{'/account/' + ${user.accountNo}}">Account Details</a><br>
+<a th:href="@{'/account/balance/' + ${user.accountNo}}">Balance Enquiry</a><br>
+<a th:href="@{'/transaction/deposit/' + ${user.accountNo}}">Deposit</a><br>
+<!-- FIXED: added /transaction prefix -->
+<a th:href="@{'/transaction/withdraw/' + ${user.accountNo}}">Withdraw</a><br>
+<a th:href="@{'/pin/change/' + ${user.accountNo}}">Change PIN</a><br>
+<a th:href="@{'/transaction/mini/' + ${user.accountNo}}">Mini Statement</a><br>
+<!-- If you add an editOptions mapping, update the link accordingly -->
+<a th:href="@{'/account/editOptions/' + ${user.accountNo}}">Edit Account Details</a><br>
+
+<p th:text="${message}"></p>
+
+</body>
+</html>

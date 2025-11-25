@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Edit All</title></head>
+<body>
+
+<h2>Edit All Details</h2>
+
+<form action="/account/edit/all" method="post">
+    <input type="hidden" name="accountNo" th:value="${accountNo}">
+
+    Name: <input type="text" name="name"><br><br>
+    Phone: <input type="text" name="phone"><br><br>
+    Email: <input type="email" name="email"><br><br>
+    Address: <input type="text" name="address"><br><br>
+
+    <button type="submit">Update All</button>
+</form>
+
+</body>
+</html>
